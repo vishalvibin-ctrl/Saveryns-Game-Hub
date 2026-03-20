@@ -1,0 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap');
+
+:root {
+  --bg: #08080e;
+  --bg-2: #0c0c14;
+  --surface: #111119;
+  --surface-2: #16161f;
+  --surface-3: #1c1c28;
+  --border: #1e1e2e;
+  --border-light: #2a2a3c;
+  --accent-1: #a78bfa;
+  --accent-1-glow: rgba(167, 139, 250, 0.3);
+  --accent-1-soft: rgba(167, 139, 250, 0.08);
+  --accent-2: #f472b6;
+  --accent-2-glow: rgba(244, 114, 182, 0.3);
+  --accent-3: #34d399;
+  --accent-3-glow: rgba(52, 211, 153, 0.3);
+  --accent-4: #fbbf24;
+  --accent-4-glow: rgba(251, 191, 36, 0.3);
+  --x-color: #ff6b4a;
+  --x-glow: rgba(255, 107, 74, 0.35);
+  --o-color: #4adbff;
+  --o-glow: rgba(74, 219, 255, 0.35);
+  --text: #e8e8f0;
+  --text-dim: #7b7b90;
+  --text-muted: #44445a;
+  --gold: #ffd700;
+  --danger: #ef4444;
+  --radius: 14px;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+html, body, #root { height: 100%; overflow: hidden; }
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Outfit', -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  touch-action: manipulation;
+  user-select: none;
+}
+
+::-webkit-scrollbar { width: 0; display: none; }
+
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+@keyframes slideUp { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes scaleIn { from { opacity: 0; transform: scale(0.85); } to { opacity: 1; transform: scale(1); } }
+@keyframes pulse { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.5; transform: scale(0.82); } }
+@keyframes drawStroke { to { stroke-dashoffset: 0; } }
+@keyframes winGlow { 0%, 100% { opacity: 0.6; } 50% { opacity: 1; } }
+@keyframes shake { 0%, 100% { transform: translateX(0); } 25% { transform: translateX(-6px); } 75% { transform: translateX(6px); } }
+@keyframes bounce { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.15); } }
+@keyframes flipIn { from { transform: rotateY(90deg); opacity: 0; } to { transform: rotateY(0); opacity: 1; } }
+@keyframes confettiFall { 0% { transform: translateY(-10px) rotate(0deg); opacity: 1; } 100% { transform: translateY(100vh) rotate(720deg); opacity: 0; } }
+@keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
